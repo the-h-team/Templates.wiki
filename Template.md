@@ -24,6 +24,9 @@ These methods mutate the current state of the builder; nulls reflect that the se
 
 ###### Miscellaneous
 - `#build` (Returns an immutable `Template`.)
+
+Completes the build process and returns an immutable Template as implemented by `SimpleTemplate`.
+
 - `#copy` (Returns a new Builder.)
 
 This process is effectively deep-copy; fields are merely copied but the structure of the builder is such that all field objects are immutable, removing the necessity to manually deep-copy collection contents.
